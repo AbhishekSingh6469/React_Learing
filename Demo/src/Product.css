@@ -1,0 +1,11 @@
+.Product{
+    border: 2px solid black;
+    border-radius :  41px ; 
+    margin-bottom : 15px ; 
+    margin-left:91px ; 
+    height:200px;
+    width:941px ; 
+    padding : 1px 10px 0 10px ; 
+    text-decoration:underline ; 
+    background-color:rgb(247, 188, 110);
+}
